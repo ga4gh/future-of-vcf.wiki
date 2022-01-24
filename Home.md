@@ -8,5 +8,6 @@ The group has defined the following problem statement summarising key issues.
 
 ## Key Documents
 
+* [Landscape Analysis and User Stories](https://docs.google.com/spreadsheets/d/1_A7Ht8LQJZLRTVfp81fmULNarqdqC8ra6xK6yH-oj9E/edit?usp=sharing)
 * [User Narratives](https://docs.google.com/document/d/1drh_4bAOS26c8Y7I19dkb87FTgfuIof87fZQqSv77kk/edit?usp=sharing)
-* [Landscape Analysis](https://docs.google.com/spreadsheets/d/1_A7Ht8LQJZLRTVfp81fmULNarqdqC8ra6xK6yH-oj9E/edit?usp=sharing)
+* [Meeting Minutes](https://docs.google.com/document/d/1OKFeHJLXoCwWybQHOsVnIG0VDtP-EaAgLUIgFzwQckQ/edit?usp=sharing)
